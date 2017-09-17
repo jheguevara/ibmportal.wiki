@@ -1,1 +1,2 @@
-Welcome to the ibmportal wiki!
+Welcome to the ibmportal and wcm software development Wiki!
+
