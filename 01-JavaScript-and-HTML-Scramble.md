@@ -12,34 +12,34 @@
 
     </body>
 
-Which one will it be?<br/>
+    Which one will it be?<br/>
 
-</script>
+    </script>
 
-result = "win";
+    result = "win";
 
-<html>
+    <html>
 
-result = "lose";
+    result = "lose";
 
-<a href="#" onclick="playRoshambo('rock')">rock</a>
+    <a href="#" onclick="playRoshambo('rock')">rock</a>
 
-if (clientGesture=='rock') {
+    if (clientGesture=='rock') {
 
-<head>
+    <head>
 
-if (clientGesture=='paper') {
+    if (clientGesture=='paper') {
 
-</html>
+    </html>
 
-playRoshambo = function(clientGesture){
+    playRoshambo = function(clientGesture){
 
-</head>
+    </head>
 
-document.getElementById('results').innerHTML = result;
+    document.getElementById('results').innerHTML = result;
 
-<body>
+    <body>
 
-<a href="#" onclick="playRoshambo('scissors')">scissors</a>
+    <a href="#" onclick="playRoshambo('scissors')">scissors</a>
 
-if (clientGesture=='scissors') {
+    if (clientGesture=='scissors') {
