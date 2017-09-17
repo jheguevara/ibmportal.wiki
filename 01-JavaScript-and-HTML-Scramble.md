@@ -1,16 +1,16 @@
-//server always chooses rock
+    //server always chooses rock
 
-<div id="results"></div>
+    <div id="results"></div>
 
-result = "tie";
+    result = "tie";
 
-<br/>
+    <br/>
 
-<script>
+    <script>
 
-<a href="#" onclick="playRoshambo('paper')">paper</a>
+    <a href="#" onclick="playRoshambo('paper')">paper</a>
 
-</body>
+    </body>
 
 Which one will it be?<br/>
 
