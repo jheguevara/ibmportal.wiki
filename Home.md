@@ -15,3 +15,15 @@ https://github.com/jheguevara/ibmportal/wiki/01-JavaScript-and-HTML-Scramble
 Then do it with pure Java code, just to prove your mettle.
 
 https://github.com/jheguevara/ibmportal/wiki/02-Standalone-Java-Code-Scramble
+
+Me on Twitter:
+
+http://www.twitter.com/cameronmcnz
+
+Life in Rochester, NY at Kodak
+
+http://www.independent.co.uk/news/world/americas/kodak-reveals-it-had-secret-nuclear-reactor-for-30-years-7754328.html
+
+Crazy WCM Context vs Item Cross Matrix
+
+https://www.ibm.com/support/knowledgecenter/en/SSHRKX_8.5.0/help/panel_help/wcm_dev_referencing_elements.html
