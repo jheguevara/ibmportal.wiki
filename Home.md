@@ -1,5 +1,9 @@
 Welcome to the ibmportal and wcm software development Wiki!
 
+You can find the Portlet Development lab and class files here:
+
+https://github.com/jheguevara/ibmportal/issues/2
+
 You'll find some fun and entertaining stuff here, that's for sure. One of those interesting things is the lab book. It will be temporarily downloadable here:
 
 https://github.com/jheguevara/ibmportal/issues/1
@@ -19,10 +23,6 @@ https://github.com/jheguevara/ibmportal/wiki/02-Standalone-Java-Code-Scramble
 Me on Twitter:
 
 http://www.twitter.com/cameronmcnz
-
-Life in Rochester, NY at Kodak
-
-http://www.independent.co.uk/news/world/americas/kodak-reveals-it-had-secret-nuclear-reactor-for-30-years-7754328.html
 
 Crazy WCM Context vs Item Cross Matrix
 
