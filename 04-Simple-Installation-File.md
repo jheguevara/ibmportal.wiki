@@ -12,3 +12,4 @@ Within the folder, unzip each item into the folder.
 
 You will need to download the JDK as well. It should be in the link for downloading files for the more thorough install.
 
+https://www.dropbox.com/s/vgrfhokjag1fygj/jdk-8u144-windows-x64.exe?dl=0
