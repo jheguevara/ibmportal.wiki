@@ -145,6 +145,8 @@ Your doView method will need to pull this data into it as it runs.
 		String country = ???.getInitParameter("country");
 		
 		String regionalRate = ???.getInitParameter("regionalrate");
-                String income = request.getPreferences().getValue("income", "0");
+                String income = request.getPreferences().getValue("income", "0");'
+
+
 
 
