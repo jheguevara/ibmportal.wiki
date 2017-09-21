@@ -1,4 +1,4 @@
-Create a new Portlet called **TaxPortlet** in a new 'Liferay Plugin' project called **RevenueServiceApp**.
+Create a new Portlet called **com.mcnz.tax.TaxPortlet** in a new 'Liferay Plugin' project called **RevenueServiceApp**.
 
 You will need to place the following entries in the web.xml file. Make sure this is placed inside the web-app tag so your code remains well formed. You may have a different display-name
 
@@ -17,43 +17,11 @@ You will need to place the following entries in the web.xml file. Make sure this
 	</context-param>
 
 
-You will also need the following entered into the appropriate spot in your portlet.xml file:
+You will also need the following entered into the appropriate spot in your portlet.xml file. Make sure hte portlet-class matches the name and package of the class you created (com.mcnz.tax.TaxPortlet):
 
-`		<portlet-name>OhioTaxPortlet</portlet-name>`
-		`<portlet-class>com.mcnz.tax.TaxPortlet</portlet-class>`
-		`<init-param>`
-			`<name>wps.markup</name>`
-			`<value>html</value>`
-		`</init-param>`
-		`<init-param>`
-			`<name>regionalrate</name>`
-			`<value>8</value>`
-		`</init-param>`
-		`<expiration-cache>0</expiration-cache>`
-		`<supports>`
-			`<mime-type>text/html</mime-type>`
-			`<portlet-mode>view</portlet-mode>`
-			`<portlet-mode>edit</portlet-mode>`
-		`</supports>`
-		`<supported-locale>en</supported-locale>`
-		`<resource-bundle>com.mcnz.tax.ohio.nl.TaxPortletResource</resource-bundle>`
-		`<portlet-info>`
-			`<title>OhioTaxPortlet</title>`
-		`</portlet-info>`
-		`<portlet-preferences>`
-			`<preference>`
-				`<name>tfa</name>`
-				`<value>10000</value>`
-				`<read-only>true</read-only>`
-			`</preference>`
-		`</portlet-preferences>`
-	`</portlet>`
-
-`		<portlet>
+		<portlet>
 		<portlet-name>FloridaTaxPortlet</portlet-name>
 		<portlet-class>com.mcnz.tax.TaxPortlet</portlet-class>
-
-
 		<init-param>
 			<name>wps.markup</name>
 			<value>html</value>
@@ -73,10 +41,60 @@ You will also need the following entered into the appropriate spot in your portl
 		<portlet-info>
 			<title>FloridaTaxPortlet</title>
 		</portlet-info>
-
-
-
-
+		<portlet-preferences>
+			<preference>
+				<name>tfa</name>
+				<value>5000</value>
+				<read-only>true</read-only>		
+                <portlet-name>OhioTaxPortlet</portlet-name>
+		<portlet-class>com.mcnz.tax.TaxPortlet</portlet-class>
+		<init-param>
+			<name>wps.markup</name>
+			<value>html</value>
+		</init-param>
+		<init-param>
+			<name>regionalrate</name>
+			<value>8</value>
+		</init-param>
+		<expiration-cache>0</expiration-cache>
+		<supports>
+			<mime-type>text/html</mime-type>
+			<portlet-mode>view</portlet-mode>
+			<portlet-mode>edit</portlet-mode>
+		</supports>
+		<supported-locale>en</supported-locale>
+		<portlet-info>
+			<title>OhioTaxPortlet</title>
+		</portlet-info>
+		<portlet-preferences>
+			<preference>
+				<name>tfa</name>
+				<value>10000</value>
+				<read-only>true</read-only>
+			</preference>
+		</portlet-preferences>
+	</portlet>
+	<portlet>
+		<portlet-name>UtahTaxPortlet</portlet-name>
+		<portlet-class>com.mcnz.tax.TaxPortlet</portlet-class>
+		<init-param>
+			<name>wps.markup</name>
+			<value>html</value>
+		</init-param>
+		<init-param>
+			<name>regionalrate</name>
+			<value>10</value>
+		</init-param>
+		<expiration-cache>0</expiration-cache>
+		<supports>
+			<mime-type>text/html</mime-type>
+			<portlet-mode>view</portlet-mode>
+			<portlet-mode>edit</portlet-mode>
+		</supports>
+		<supported-locale>en</supported-locale>
+		<portlet-info>
+			<title>UtahTaxPortlet</title>
+		</portlet-info>
 		<portlet-preferences>
 			<preference>
 				<name>tfa</name>
@@ -85,7 +103,45 @@ You will also need the following entered into the appropriate spot in your portl
 			</preference>
 		</portlet-preferences>
 
-
-	</portlet>`
+	</portlet>
+		<portlet>
+		<portlet-name>FloridaTaxPortlet</portlet-name>
+		<portlet-class>com.mcnz.tax.TaxPortlet</portlet-class>
+		<init-param>
+			<name>wps.markup</name>
+			<value>html</value>
+		</init-param>
+		<init-param>
+			<name>regionalrate</name>
+			<value>10</value>
+		</init-param>
+		<expiration-cache>0</expiration-cache>
+		<supports>
+			<mime-type>text/html</mime-type>
+			<portlet-mode>view</portlet-mode>
+			<portlet-mode>edit</portlet-mode>
+		</supports>
+		<supported-locale>en</supported-locale>
+		<portlet-info>
+			<title>FloridaTaxPortlet</title>
+		</portlet-info>
+		<portlet-preferences>
+			<preference>
+				<name>tfa</name>
+				<value>5000</value>
+				<read-only>true</read-only>
+			</preference>
+		</portlet-preferences>
+	</portlet>
 
 Your doView method will need to pull this data into it as it runs. 
+
+
+`		PortletContext context = this.getPortletContext();
+		PortletConfig config = this.getPortletConfig();
+
+		String fedRate = context.getInitParameter("fedrate");
+		String regionName = context.getInitParameter("regionname");
+		String country = context.getInitParameter("country");
+		
+		String regionalRate = config.getInitParameter("regionalrate");`
