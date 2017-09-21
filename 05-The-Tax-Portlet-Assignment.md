@@ -1,4 +1,4 @@
-Create a new Portlet called **com.mcnz.tax.TaxPortlet** in a new 'Liferay Plugin' project called **RevenueServiceApp**.
+Create a new Portlet called **com.mcnz.tax.TaxPortlet** in a new 'Liferay Plugin' project called **RevenueServiceApp**. Create the portlet with both a doView, processAction and **doEdit **method
 
 You will need to place the following entries in the web.xml file. Make sure this is placed inside the web-app tag so your code remains well formed. You may have a different display-name
 
@@ -156,7 +156,7 @@ The fed rate is: 35%
 The regional rate for you is: 10%
 You owen: $45,000
 
-When completed, up your game by 
+When completed, up your game by adding an edit.jsp file to the application and use this to update a user's income in their preferences. The edit.jsp should have a link that takes the user back to the render view of the portlet.
 
 
 
