@@ -2,19 +2,19 @@ Create a new Portlet called **TaxPortlet** in a new 'Liferay Plugin' project cal
 
 You will need to place the following entries in the web.xml file. Make sure this is placed inside the web-app tag so your code remains well formed. You may have a different display-name
 
-`	<display-name>Tax Application</display-name>
-	<context-param>
-		<param-name>fedrate</param-name>
-		<param-value>35</param-value>
-	</context-param>
-	<context-param>
-		<param-name>regionname</param-name>
-		<param-value>state</param-value>
-	</context-param>
-		<context-param>
-		<param-name>country</param-name>
-		<param-value>USA</param-value>
-	</context-param>`
+`	<display-name>Roshambo</display-name>`
+	`<context-param>`
+		`<param-name>fedrate</param-name>`
+		`<param-value>35</param-value>`
+	`</context-param>`
+	`<context-param>`
+		`<param-name>regionname</param-name>`
+		`<param-value>state</param-value>`
+	`</context-param>`
+		`<context-param>`
+		`<param-name>country</param-name>`
+		`<param-value>USA</param-value>`
+	`</context-param>`
 
 
 You will also need the following entered into the appropriate spot in your portlet.xml file:
