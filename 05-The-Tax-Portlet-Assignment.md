@@ -2,7 +2,7 @@ Create a new Portlet called **com.mcnz.tax.TaxPortlet** in a new 'Liferay Plugin
 
 You will need to place the following entries in the web.xml file. Make sure this is placed inside the web-app tag so your code remains well formed. You may have a different display-name
 
-	<display-name>Roshambo</display-name>
+	<display-name>Tax Calculator Portlet</display-name>
 	<context-param>
 		<param-name>fedrate</param-name>
 		<param-value>35</param-value>
@@ -37,7 +37,6 @@ You will also need the following entered into the appropriate spot in your portl
 			<portlet-mode>edit</portlet-mode>
 		</supports>
 		<supported-locale>en</supported-locale>
-		<resource-bundle>com.mcnz.tax.utah.nl.TaxPortletResource</resource-bundle>
 		<portlet-info>
 			<title>FloridaTaxPortlet</title>
 		</portlet-info>
