@@ -137,7 +137,7 @@ You will also need the following entered into the appropriate spot in your portl
 Your doView method will need to pull this data into it as it runs. 
 
 
-`		PortletContext context = this.getPortletContext();
+		PortletContext context = this.getPortletContext();
 		PortletConfig config = this.getPortletConfig();
 
 		String fedRate = ???.getInitParameter("fedrate");
@@ -145,7 +145,18 @@ Your doView method will need to pull this data into it as it runs.
 		String country = ???.getInitParameter("country");
 		
 		String regionalRate = ???.getInitParameter("regionalrate");
-                String income = request.getPreferences().getValue("income", "0");'
+                String income = request.getPreferences().getValue("income", "0");
+
+The portlet, when it runs, should display something like:
+
+Your income was: 110000
+Your TFSA deposit was 1000
+Your taxable income is: 100000
+The fed rate is: 35%
+The regional rate for you is: 10%
+You owen: $45,000
+
+When completed, up your game by 
 
 
 
