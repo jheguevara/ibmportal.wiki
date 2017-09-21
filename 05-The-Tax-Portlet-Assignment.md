@@ -140,8 +140,11 @@ Your doView method will need to pull this data into it as it runs.
 `		PortletContext context = this.getPortletContext();
 		PortletConfig config = this.getPortletConfig();
 
-		String fedRate = context.getInitParameter("fedrate");
-		String regionName = context.getInitParameter("regionname");
-		String country = context.getInitParameter("country");
+		String fedRate = ???.getInitParameter("fedrate");
+		String regionName = ???.getInitParameter("regionname");
+		String country = ???.getInitParameter("country");
 		
-		String regionalRate = config.getInitParameter("regionalrate");`
+		String regionalRate = ???.getInitParameter("regionalrate");
+                String income = request.getPreferences().getValue("income", "0");
+
+
