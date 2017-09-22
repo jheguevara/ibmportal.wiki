@@ -1,0 +1,23 @@
+Take a look here for files:
+
+https://www.dropbox.com/sh/1ndq7kle4dzyzb3/AACH4ixBUKCEN54CbS9oxSo2a?dl=0
+
+Find the index(1).jsp page that looks like this:
+
+<%@ taglib uri="http://java.sun.com/portlet_2_0" prefix="portlet"%>
+<%@ taglib uri="http://java.sun.com/jstl/core_rt" prefix="c"%>
+<%@ taglib prefix="fmt" uri="http://java.sun.com/jstl/fmt" %>
+<portlet:defineObjects /> 
+
+
+<c:set var="ns" scope="page" value="${renderResponse.getNamespace()}" /> 
+<c:set var="cp" scope="page" value="${renderRequest.getContextPath()}" />
+
+      
+Cameron's Spring Portlet on view index
+
+<p>Would you like to play a game?</p>
+
+<a href='<portlet:renderURL><portlet:param name="flow" value="yestogame"/></portlet:renderURL>'>Yes</a>
+ | 
+<a href='<portlet:renderURL ><portlet:param name="flow" value="notogame"/></portlet:renderURL>'>No</a>
