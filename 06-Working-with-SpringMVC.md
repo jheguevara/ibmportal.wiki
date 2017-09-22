@@ -30,31 +30,5 @@ https://www.dropbox.com/s/jtkzyevilmbwcit/PortletController.java?dl=0
 
 After creating a JSP and PortletController, you need to update the portlet.xml file
 
-'
-<?xml version="1.0"?>
+Move your JSP files into a folder name \jsp\view under WEB-INF
 
-<portlet-app xmlns="http://java.sun.com/xml/ns/portlet/portlet-app_2_0.xsd"
-	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-	xsi:schemaLocation="http://java.sun.com/xml/ns/portlet/portlet-app_2_0.xsd http://java.sun.com/xml/ns/portlet/portlet-app_2_0.xsd"
-	version="2.0">
-	<portlet>
-		<portlet-name>orthoclinical-spring-portlet</portlet-name>
-		<display-name>orthoclinical-spring-portlet</display-name>
-		<portlet-class>org.springframework.web.portlet.DispatcherPortlet</portlet-class>
-		<init-param>
-			<name>contextConfigLocation</name>
-			<value>/WEB-INF/spring/orthoclinical-cameron-portlet.xml</value>
-		</init-param>
-		<expiration-cache>0</expiration-cache>
-		<supports>
-			<mime-type>text/html</mime-type>
-			<portlet-mode>view</portlet-mode>
-		</supports>
-		<portlet-info>
-			<title>orthoclinical-spring-portlet</title>
-			<short-title>orthoclinical-spring-portlet</short-title>
-			<keywords>orthoclinical-spring-portlet</keywords>
-		</portlet-info>
-	</portlet>
-
-</portlet-app>'
