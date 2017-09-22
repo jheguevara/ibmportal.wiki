@@ -32,3 +32,4 @@ After creating a JSP and PortletController, you need to update the portlet.xml f
 
 Move your JSP files into a folder name \jsp\view under WEB-INF
 
+Need to make sure we have the file: /WEB-INF/spring/orthoclinical-cameron-portlet.xml
