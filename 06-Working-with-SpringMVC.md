@@ -4,6 +4,8 @@ https://www.dropbox.com/sh/1ndq7kle4dzyzb3/AACH4ixBUKCEN54CbS9oxSo2a?dl=0
 
 Find the index(1).jsp page that looks like this:
 
+https://www.dropbox.com/s/2297wxla3uy5ukc/index%20%281%29.jsp?dl=0
+
 <%@ taglib uri="http://java.sun.com/portlet_2_0" prefix="portlet"%>
 <%@ taglib uri="http://java.sun.com/jstl/core_rt" prefix="c"%>
 <%@ taglib prefix="fmt" uri="http://java.sun.com/jstl/fmt" %>
@@ -21,3 +23,8 @@ Cameron's Spring Portlet on view index
 <a href='<portlet:renderURL><portlet:param name="flow" value="yestogame"/></portlet:renderURL>'>Yes</a>
  | 
 <a href='<portlet:renderURL ><portlet:param name="flow" value="notogame"/></portlet:renderURL>'>No</a>
+
+Then bring the controller into your application.
+
+https://www.dropbox.com/s/jtkzyevilmbwcit/PortletController.java?dl=0
+
